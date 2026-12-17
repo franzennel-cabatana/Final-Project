@@ -1,0 +1,68 @@
+{
+ "personalInfo":{
+    "name":"Franzennel C. Cabataña",
+    "role":"3rd Year IT Student & Web Designer",
+    "tagline":"I build creative websites inspired by the everyday life.",
+    "about":"I started learning HTML to pour my creative ideas into reality. Now I study information technology and explore how typography, color and accessible code can make everyday tools easier to use. My goal is to work as a front-end developer.",
+    "image":"images/profile.svg",
+    "alt":"Franzennel's pic <3",
+    "email":"franzennelc@gmail.com"
+},
+ "skills":[{
+    "title":"Development",
+    "items":["HTML5","CSS3","JavaScript"]},
+    {"title":"Design",
+     "items":["Wireframing","Typography","Prototyping", "Drawing", "Color Theory"]},
+    {"title":"Tools",
+     "items":["Git","Figma","VS Code", "Canva", "ibisPaint X"]
+     }],
+
+ "projects":[
+    {"title":"AirLink",
+        "description":"Placement",
+        "image":"images/fern.svg",
+        "alt":"Placement",
+        "technologies":["HTML","CSS","JavaScript"],
+        "category":"Web",
+        "link":"https://airlink-frontend-n4tg.onrender.com/"
+    },
+
+    {"title":"Placement",
+        "description":"Placement",
+        "image":"images/petal.svg",
+        "alt":"Placement",
+        "technologies":["CSS","JavaScript"],
+        "category":"Design",
+        "link":"petal.html"
+    },
+
+    {"title":"Placement",
+        "description":"Placement",
+        "image":"images/water.svg",
+        "alt":"Placement",
+        "technologies":["HTML","CSS"],
+        "category":"Web",
+        "link":"water.html"
+    }
+],
+
+ "education":[
+    {"institution":"Caraga State University",
+    "program":"BS in Information Technology",
+    "dates":"2024 – Present",
+    "description":"Studying web development, user interface design and database fundamentals."
+    }
+],
+
+ "socialLinks":[
+    {
+        "title":"GitHub",
+        "link":"https://github.com/franzennel-cabatana"
+    },
+
+    {
+        "title":"LinkedIn",
+        "link":"https://www.linkedin.com/"
+        }
+    ]
+}
